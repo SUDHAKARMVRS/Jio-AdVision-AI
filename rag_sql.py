@@ -1,7 +1,7 @@
 from groq import Groq
 import pandas as pd
 
-client = Groq(api_key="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")
+client = Groq(api_key="*********************************************")
 
 # -------------------------
 # SQL EXECUTION
