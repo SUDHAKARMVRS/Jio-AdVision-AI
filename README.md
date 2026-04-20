@@ -214,21 +214,7 @@ set GROQ_API_KEY=your_key
 
 ## 👨‍💻 Author
 
-**SuG (AdVision AI Developer)**
+**SuG (Data Analyst)**
 AI + Data + Cloud Enthusiast 🚀
 
 ---
-
-## ⭐ Support
-
-If you like this project:
-
-* ⭐ Star the repo
-* 🍴 Fork it
-* 🧠 Build on top of it
-
----
-
-## 📜 License
-
-MIT License
