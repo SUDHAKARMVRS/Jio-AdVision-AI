@@ -214,7 +214,7 @@ set GROQ_API_KEY=your_key
 
 ## 👨‍💻 Author
 
-**SuG (Data Analyst)**
+**Sudhakar (Data Analyst)**
 AI + Data + Cloud Enthusiast 🚀
 
 ---
